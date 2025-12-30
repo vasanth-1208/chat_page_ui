@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #0f172a;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Chat Container */
+.chat-app {
+  width: 360px;
+  height: 520px;
+  background: #020617;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+/* Header */
+.chat-header {
+  padding: 15px;
+  background: #020617;
+  border-bottom: 1px solid #1e293b;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #38bdf8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #020617;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.user-info h4 {
+  color: #e5e7eb;
+}
+
+.user-info span {
+  font-size: 12px;
+  color: #22c55e;
+}
+
+/* Chat Body */
+.chat-body {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Messages */
+.message {
+  max-width: 75%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  position: relative;
+  font-size: 14px;
+}
+
+.message p {
+  margin-bottom: 4px;
+}
+
+.message .time {
+  font-size: 10px;
+  opacity: 0.7;
+}
+
+/* Received */
+.received {
+  background: #1e293b;
+  align-self: flex-start;
+  border-bottom-left-radius: 4px;
+}
+
+/* Sent */
+.sent {
+  background: #38bdf8;
+  color: #020617;
+  align-self: flex-end;
+  border-bottom-right-radius: 4px;
+}
+
+/* Input */
+.chat-input {
+  padding: 12px;
+  display: flex;
+  gap: 10px;
+  border-top: 1px solid #1e293b;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+.chat-input button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #38bdf8;
+  color: #020617;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Scrollbar */
+.chat-body::-webkit-scrollbar {
+  width: 5px;
+}
+.chat-body::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 10px;
+}
+ 
